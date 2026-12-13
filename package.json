@@ -1,0 +1,42 @@
+{
+  "name": "magpie-relay-pool",
+  "version": "0.1.0",
+  "description": "OpenCode provider plugin: one provider, many relays — each account carries its own API key and endpoint",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "test",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "relay",
+    "multi-endpoint"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aqiu817/magpie-relay-pool.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "magpie": {
+    "name": "Relay Pool",
+    "summary": {
+      "en": "One provider for all your relays: each account is its own API key + endpoint pair, models are listed per account and requests go to the endpoint they belong to.",
+      "zh": "把多个中转站收进一个供应商：每个账号 = 一对 API Key + 端点，模型按账号分别拉取，请求走各自归属的端点。"
+    },
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgo8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0RkQxQkIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxOTU3QTciLz4KPC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+CjxjaXJjbGUgY3g9IjMyIiBjeT0iMTYiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz4KPGNpcmNsZSBjeD0iMTQiIGN5PSI0NiIgcj0iNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC45NSIvPgo8Y2lyY2xlIGN4PSIzMiIgY3k9IjQ2IiByPSI1IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjkiLz4KPGNpcmNsZSBjeD0iNTAiIGN5PSI0NiIgcj0iNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC44NSIvPgo8cGF0aCBkPSJNMzIgMjFMMTQgNDFNMzIgMjFMMzIgNDFNMzIgMjFMNTAgNDEiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz4KPC9zdmc+"
+  },
+  "homepage": "https://github.com/aqiu817/magpie-relay-pool#readme"
+}
